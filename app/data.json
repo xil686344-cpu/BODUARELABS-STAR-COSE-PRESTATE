@@ -1,0 +1,5 @@
+{
+  "seed_items": [
+    {"id": "trapano", "name": "Trapano avvitatore", "qty": "1", "owner": "io", "box": "garage"}
+  ]
+}
