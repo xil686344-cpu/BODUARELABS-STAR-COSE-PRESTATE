@@ -6,9 +6,9 @@
 
 Qui a ta perceuse, et quand aviez-vous dit de la rendre ? Registre de prêts avec dates, hors-ligne. Sans comptes.
 
-![demo](docs/demo.gif)
+![demo](docs/demo-fr.gif)
 
-![screenshot](docs/screenshot.png)
+![screenshot](docs/screenshot-fr.png)
 
 ## Comment ça marche
 
