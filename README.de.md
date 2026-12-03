@@ -6,9 +6,9 @@
 
 Wer hat deine Bohrmaschine, und wann wolltet ihr sie zurückgeben? Leihregister mit Terminen, offline. Keine Konten.
 
-![demo](docs/demo.gif)
+![demo](docs/demo-de.gif)
 
-![screenshot](docs/screenshot.png)
+![screenshot](docs/screenshot-de.png)
 
 ## Wie es funktioniert
 
