@@ -38,6 +38,14 @@ prestiti lend trapano paolo --due 2026-12-20
 
 Calculado en local con tus reglas. Sin red, sin cuenta, sin nube.
 
+## Monterey en Mac Pro 2013 (Trashcan): TIPS y SOLUCIONES
+
+Pensado para este Mac: **Mac Pro 2013 (MacPro6,1, Trashcan) — Xeon de 6 núcleos, 64 GB de RAM, doble AMD FirePro D500 — con macOS Monterey (12.x)**, el último macOS oficial para esta máquina. Catalina sigue siendo compatible: abajo hay notas adicionales para Monterey.
+
+- **PC/Mac en Monterey**: CLI y tests con Python Intel de python.org (`python -m pytest pc/ -q`); `mac/`/`ios/` compilan con Xcode máx. 14.2, `android/` con Android Studio.
+- **Todo offline**: sin cuenta, sin nube — ideal para el Trashcan incluso sin red.
+- **WORKAROUND iOS**: firmar `ios/` necesita Xcode 14.2 (sideload personal); si no, usa `pc/` o `mac/`.
+
 ## Licencia
 
 MIT — ver `LICENSE`.
