@@ -8,9 +8,9 @@ Who borrowed your drill, and when did you agree to get it back?
 Lent/borrowed ledger with due dates, offline for PC, Mac, iOS
 and Android. No accounts, no cloud.
 
-![demo](docs/demo.gif)
+![demo](docs/demo-en.gif)
 
-![screenshot](docs/screenshot.png)
+![screenshot](docs/screenshot-en.png)
 
 ## How it works
 
