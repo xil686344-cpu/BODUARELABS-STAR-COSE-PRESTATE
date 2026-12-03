@@ -40,6 +40,14 @@ prestiti lend trapano paolo --due 2026-12-20
 
 Computed locally from your rules. No network, no account, no cloud.
 
+## Monterey on Mac Pro 2013 (Trashcan): TIPS and WORKAROUNDS
+
+Written for this Mac: **Mac Pro 2013 (MacPro6,1, Trashcan) — 6-core Xeon, 64 GB RAM, dual AMD FirePro D500 — running macOS Monterey (12.x)**, the last official macOS for this machine. Catalina is still supported: below are extra notes for Monterey.
+
+- **PC/Mac on Monterey**: CLI and tests with python.org Intel Python (`python -m pytest pc/ -q`); `mac/`/`ios/` shells build with Xcode max 14.2, `android/` with Android Studio.
+- **Fully offline**: no account, no cloud — ideal for the Trashcan even with no network.
+- **WORKAROUND iOS**: signing `ios/` needs Xcode 14.2 (personal sideload); otherwise use `pc/` or `mac/`.
+
 ## License
 
 MIT — see `LICENSE`.
