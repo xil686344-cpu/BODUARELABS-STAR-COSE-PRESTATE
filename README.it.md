@@ -8,9 +8,9 @@ Chi ha il tuo trapano, e quando ve lo siete detti di restituirlo?
 Registro prestiti dati/ricevuti con scadenze, offline per PC, Mac,
 iOS e Android. Niente account, niente cloud.
 
-![demo](docs/demo.gif)
+![demo](docs/demo-it.gif)
 
-![screenshot](docs/screenshot.png)
+![screenshot](docs/screenshot-it.png)
 
 ## Come funziona
 
